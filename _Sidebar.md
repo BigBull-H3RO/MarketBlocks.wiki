@@ -1,0 +1,13 @@
+- [Home](Home)
+- [SingleOfferShop (Player Shops)](SingleOfferShop)
+  - [Settings Overview](SingleOfferShop-Settings)
+  - [Admin Shop Mode](SingleOfferShop-Admin-Shop-Mode)
+  - [Setup Examples](SingleOfferShop-Examples-and-Common-Setups)
+- [Marketplace (Server Hub)](Marketplace)
+  - [Dynamic Pricing & Limits](Marketplace-Dynamic-Pricing-and-Limits)
+  - [JSON Configuration Guide](Marketplace-JSON-Configuration-Guide)
+- [Trader NPCs (Wandering Buyers)](Trader-NPC)
+- [Commands & Permissions](Commands-and-Permissions)
+- [Configuration Guide](Configuration-Guide)
+- [Mod Compatibility](Mod-Compatibility)
+
